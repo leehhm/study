@@ -1,0 +1,8 @@
+# Local build outputs
+*.exe
+*.o
+*.obj
+*.tmp
+
+# Machine-specific editor settings
+.vscode/
