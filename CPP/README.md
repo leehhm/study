@@ -9,7 +9,7 @@
 | [STEP01](./STEP01/) | 컴파일과 실행, 표준 입출력, 자료형, 오디오 샘플 수 계산 | [실습 4개와 실행 결과](./STEP01/README.md) · [오류 해결 기록](./STEP01/TROUBLESHOOTING.md) |
 | [STEP02](./STEP02/) | 시간과 샘플 수를 양방향으로 변환하기 | [실습과 실행 결과](./STEP02/README.md) · [오류 해결 기록](./STEP02/TROUBLESHOOTING.md) |
 | [STEP03](./STEP03/) | 정수 나눗셈, 반올림, 200개 구간의 누적 오차 | [실습 3개와 실행 결과](./STEP03/README.md) · [오류 해결 기록](./STEP03/TROUBLESHOOTING.md) |
-| STEP04 | 조건문과 함수로 주파수와 시간 입력값 검사하기 | 예정 |
+| [STEP04](./STEP04/) | 입력값 검사와 샘플 수 계산 함수, 0 Hz와 0 ms 구분 | [실습 2개와 실행 결과](./STEP04/README.md) · [오류 해결 기록](./STEP04/TROUBLESHOOTING.md) |
 
 ## 실습 환경
 
